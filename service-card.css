@@ -1,0 +1,248 @@
+
+        .service-card {
+            background: white;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            height: 350px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e6e6e6;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Text content area */
+        .card-content {
+            padding: 35px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            z-index: 4;
+        }
+        
+        .service-number {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            color: #e74c3c;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e74c3c;
+            font-weight: 600;
+        }
+        
+        .card-description {
+            color: #546e7a;
+            line-height: 1.8;
+            font-size: 1rem;
+            flex-grow: 1;
+        }
+        
+        /* CIRCLE container - not rectangle! */
+        .half-circle-container {
+            position: absolute;
+            bottom: -180px; /* Half of circle outside card */
+            left: 38%;
+            transform: translateX(-50%);
+            width: 400px;
+            height: 340px;
+            border-radius: 50%; /* This makes it a perfect circle */
+            overflow: hidden;
+            z-index: 3;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(121, 120, 120, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .half-circle-container:hover {
+            transform: translateX(-50%) scale(1.05);
+            box-shadow: 0 8px 30px rgba(163, 163, 163, 0.5);
+        }
+        
+        /* Default state - grey background */
+        .hover-trigger {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #9c9b9b, #858585);
+            transition: all 0.4s ease;
+            z-index: 2;
+        }
+        
+        /* Image inside the circle */
+        .circle-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            object-fit: contain;
+            width:100%;
+            height:60%;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .half-circle-container:hover .circle-image {
+            opacity: 1;
+        }
+        
+        .half-circle-container:hover .hover-trigger {
+            opacity: 0;
+        }
+        
+        /* Tooltip for the image */
+        .image-tooltip {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        
+        .image-tooltip::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid rgba(0, 0, 0, 0.9);
+        }
+        
+        .half-circle-container:hover .image-tooltip {
+            opacity: 1;
+            transform: translateX(-50%) translateY(-10px);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .service-card {
+                height: 470px;
+            }
+            
+            .card-content {
+                height: 270px;
+            }
+            
+            .half-circle-container {
+                width: 350px;
+                height: 350px;
+                bottom: -125px;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            color: #546e7a;
+            font-size: 0.9rem;
+            padding: 20px;
+        }
+
+        /* **** */
+
+@media (max-width: 768px) {
+
+        .service-card {
+            background: white;
+            /* border-radius: 12px; */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            height: 400px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e6e6e6;
+        }
+             /* CIRCLE container - not rectangle! */
+        .half-circle-container {
+            position: absolute;
+            bottom: -160px; /* Half of circle outside card */
+            left: 30%;
+            transform: translateX(-50%);
+            width: 350px;
+            height: 340px;
+            border-radius: 50%; /* This makes it a perfect circle */
+            overflow: hidden;
+            z-index: 3;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(121, 120, 120, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .half-circle-container:hover {
+            transform: translateX(-50%) scale(1.05);
+            box-shadow: 0 8px 30px rgba(163, 163, 163, 0.5);
+        }
+}
+
+ @medi (max-width: 576px) {
+
+        .service-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            height: 400px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e6e6e6;
+        }
+             /* CIRCLE container - not rectangle! */
+        .half-circle-container {
+            position: absolute;
+            bottom: -60px; /* Half of circle outside card */
+            left: 10%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 300px;
+            border-radius: 50%; /* This makes it a perfect circle */
+            overflow: hidden;
+            z-index: 3;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(121, 120, 120, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .half-circle-container:hover {
+            transform: translateX(-50%) scale(1.05);
+            box-shadow: 0 8px 30px rgba(163, 163, 163, 0.5);
+        }
+} 

@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- remix icon CDN  Link-->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" /> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Splide CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
+    <!-- <link rel="stylesheet" href="logo-show.css"> -->
+    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="service-card.css">
+    <!-- <link rel="stylesheet" href="/css/languagebutton.css"> -->
+    <title>Herdem</title>
+    <link rel="icon" type="image/x-icon" href="/images/icons/image.png">
+    <style>
+        /* Show desktop logo by default */
+        .logo-desktop {
+            display: block;
+        }
+
+        /* Hide mobile logo by default */
+        .logo-mobile {
+            display: none;
+        }
+
+        /* On mobile & tablet (up to 991px), switch logos */
+        @media (max-width: 991.98px) {
+            .logo-desktop {
+                display: none !important;
+            }
+
+            .logo-mobile {
+                display: block !important;
+            }
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- --------Top bar --------- -->
+    <section>
+        <div class="container-fluid top_bg_color">
+            <div class="row ">
+                <div class="col d-none d-md-block ms-5  text-white">
+                    <div class="pt-3 d-flex  justify-content-start align-items-center ">
+                        <p><i class="bi bi-geo-alt"></i></p>
+                        <p style="font-size: 12px;">Ofis Kule:2 Kat:18, No:12, Sisli Mecidiyekoy, Istanbul, Turkey
+                        </p>
+                    </div>
+                </div>
+                <div class="col d-none d-md-block ">
+                    <div class=" pt-2 d-flex  gap-4 justify-content-end align-items-center">
+                        <p><a href="#"><i class="bi bi-linkedin  text-white fs-6"></i></a></p>
+                        <p><a href="#"><i class="bi bi-twitter-x text-white fs-6"></i></a></p>
+                        <p><a href="#"><i class="bi bi-spotify text-white fs-6"></i></a></p>
+                        <p><a href="#"><i class="bi bi-youtube  text-white fs-5"></i></a></p>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- -------- End Top bar --------- -->
+
+    <!-- --------Start first  navBar --------- -->
+    <section>
+        <div class="container logo-desktop" style="height:60px; text-align:center;">
+            <div class="row  ">
+                <nav class="navbar navbar-expand-lg ">
+
+                    <!-- left side menu -->
+                    <ul class="navbar-nav  mb-2 mb-lg-0 " style="position:relative;">
+                        <li class="nav-item dropdown ">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                The Firm
+                            </a>
+                            <ul class="dropdown-menu "
+                                style=" left:30px; top: 40% !important;  transform: translateY(0) !important;">
+                                <li><a class="dropdown-item " href="#">About us</a></li>
+                                <li><a class="dropdown-item " href="#">Community</a></li>
+                                <li><a class="dropdown-item " href="#">Compliances</a></li>
+                                <li><a class="dropdown-item" href="#">Social Responsibility</a></li>
+                                <li><a class="dropdown-item" href="#">Conduct & Ethics</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown ">
+                            <a class="nav-link dropdown-toggle  " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Capabilities
+                            </a>
+                            <ul class="dropdown-menu "
+                                style=" left:30px; top: 40% !important;  transform: translateY(0) !important;">
+                                <li><a class="dropdown-item" href="#">Social Responsibility</a></li>
+                                <li><a class="dropdown-item" href="#">Conduct & Ethics</a></li>
+                                <li><a class="dropdown-item" href="#">Human Resources</a></li>
+                                <li><a class="dropdown-item" href="#">Our Client</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item ">
+                            <a class="nav-link active" aria-current="page" href="#"> Explore </a>
+                        </li>
+                        <!-- desktop logo -->
+                        <li class="nav-item">
+                            <div class="logo-desktop">
+                                <img src="/images/icons/Logo.png" alt="logo"
+                                    style=" position: relative;top: -68px;left:50px; z-index:1;">
+                            </div>
+                        </li>
+
+                        <li class="nav-item ">
+                            <a class="nav-link active ps-5" style="white-space: nowrap;" aria-current="page"
+                                href="#">News & Events</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link active ps-4" aria-current="page" href="#">Contact</a>
+                        </li>
+                        <li>
+                            <button class="btn btn-outline-danger px-4 ms-5 " type="submit"
+                                style="height: 44px; ">Search</button>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- End First navbar -->
+
+    <!-- second Navbar   For mobile screen  -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary logo-mobile ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="/images/icons/herdemlogo.png" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            The Firm
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Capabilities
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">News & Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- second Navbar -->
+
+
+    <!-- Carousel -->
+    <section class="pb-5">
+        <div id="myCarousel" class="carousel slide " data-bs-ride="carousel">
+            <div class="carousel-inner ">
+                <div class="carousel-item active overlay ">
+                    <img src="images/office/bgimage.png" alt="Slide 1">
+                </div>
+                <div class="carousel-item hero_section">
+                    <img src="images/office/bgimage.png" alt="Slide 2">
+                </div>
+                <div class="carousel-item hero_section">
+                    <img src="images/office/bgimage.png" alt="Slide 3">
+                </div>
+                <div class="carousel-item hero_section">
+                    <img src="images/office/bgimage.png" alt="Slide 4">
+                </div>
+                <div class="carousel-item hero_section">
+                    <img src="images/office/bgimage.png" alt="Slide 5">
+                </div>
+            </div>
+            <!-- End Carousel -->
+
+            <!-- Custom stacked controls on RIGHT -->
+            <div class="carousel-controls-stack d-none d-md-block ">
+                <!-- Previous Button (←) -->
+                <button class="carousel-control-btn mb-3" id="btn-prev" >
+                    ←
+                </button>
+                <!-- Next Button (→) -->
+                <button class="carousel-control-btn " id="btn-next">
+                    →
+                </button>
+            </div>
+        </div>
+
+
+        <div class=" container pt-5 d-flex justify-content-center"
+            style="position:absolute;top: 90px; left:60px; z-index:1;">
+            <div class="row">
+                <div class="col-12 text-white text-center ">
+                    <div class="">
+                        <p class="pt-4 fs-4" style=" letter-spacing:2px;">We Are The Best</p>
+                        <h1 class="">HERDEM Stands Ready to Assist Your Organization </h1>
+                        <h1 class="pb-4">In Latest Sanctions Scheme to Russia and Belarus</h1>
+                        <p class="w-50 m-auto text-center pb-4">Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit,
+                            sed do eiusmod tempor incididunt ut
+                            labore et dolore.</p>
+                        <div
+                            class="d-flex justify-content-center align-items-center flex-lg-row flex-column gap-4 pb-5 ">
+                            <button class="py-3 px-4 fw-bold  btn-custom fs-6">Free Consultant <i
+                                    class="fa-solid fa-arrow-trend-up " style="color: #444343;"></i></button>
+                            <button class=" py-3 px-4  fw-bold  btn-custom fs-6 "
+                                style="background: transparent; color:#ffffff">Explore More <i
+                                    class="fa-solid fa-arrow-trend-up " style="color: #ffffff;"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- End hero Section -->
+
+    <!-- -------- Competitive Pricing cards----------- -->
+    <section class="bg_scale ">
+        <div class="container-fluid ">
+            <div class="container position-relative z-1 " style="margin-top: -100px;">
+                <div class="row pb-4 gy-3 gy-lg-0 Compet_pricing">
+
+                    <div class="col-lg-4">
+                        <div class=" bg_card_3  text-white text-center px-4 py-5">
+                            <div class="border border-0 p-3">
+                                <i class="fa-regular fa-credit-card fs-1"></i>
+                                <h5 class="pt-3">Competitive Pricing</h5>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class=" bg_card_3  text-white text-center px-4 py-5">
+                            <div class="border border-0 p-3">
+                                <i class="fa-regular fa-credit-card fs-1"></i>
+                                <h5 class="pt-3">99% Winning Guarantee</h5>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class=" bg_card_3  text-white text-center px-4 py-5">
+                            <div class="border border-0 p-3">
+                                <i class="fa-regular fa-credit-card fs-1"></i>
+                                <h5 class="pt-3">Quick & Positive Result</h5>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class=" row row-cols-lg-4 row-cols-md-2 row-cols-1 pb-5 d-flex justify-content-center m-auto gy-5 gy-lg-0">
+                    <!-- Badge 1 -->
+                    <div class="col text-danger">
+                        <div class=" d-flex flex-column justify-content-center align-items-center gap-5">
+                            <img src="/images/icons/Badge.png" class="img-fluid" alt="Badge"
+                                style="width:220px; height:220px">
+                            <div class="d-flex flex-column justify-content-center align-items-center content mb-5">
+                                <span class="">Completed</span>
+                                <span class="fw-bold  fs-4">26050</span>
+                                <span>Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Badge 2 -->
+                    <div class="col text-danger">
+                        <div class=" d-flex flex-column justify-content-center align-items-center gap-5">
+                            <img src="/images/icons/Badge.png" class="img-fluid" alt="Badge"
+                                style="width:220px; height:220px">
+                            <div class="d-flex flex-column justify-content-center align-items-center content mb-4">
+                                <span class="">Professional</span>
+                                <span class="fw-bold  fs-4">250+</span>
+                                <span>Lawyers</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Badge 3 -->
+                    <div class="col text-danger">
+                        <div class=" d-flex flex-column justify-content-center align-items-center gap-5">
+                            <img src="/images/icons/Badge.png" class="img-fluid" alt="Badge"
+                                style="width:220px; height:220px">
+                            <div class="d-flex flex-column justify-content-center align-items-center content mb-4">
+                                <span class="">Satisfied</span>
+                                <span class="fw-bold  fs-4">1750+</span>
+                                <span>Clints</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Badge 4 -->
+                    <div class="col text-danger">
+                        <div class=" d-flex flex-column justify-content-center align-items-center gap-5">
+                            <img src="/images/icons/Badge.png" class="img-fluid" alt="Badge"
+                                style="width:220px; height:220px">
+                            <div class="d-flex flex-column justify-content-center align-items-center content">
+                                <span class="">Awards</span>
+                                <span class="fw-bold fs-4">120</span>
+                                <span>Winner</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- -- badge-4--- -->
+                </div>
+            </div>
+            <!-- ******************Badges******************** -->
+        </div>
+    </section>
+    <!-- --------End Competitive Pricing cards----------- -->
+
+
+
+
+    <!-- ****** Founder's Message ****** -->
+    <section class="bg-scale ">
+        
+        <div class="container py-5 ">
+            <div class="row g-4 ">
+                <div class="col-lg-6 col-12 ">
+                    <div class="image-section">
+                        <p class="vertical-text fs-6" style="text-align: end; ">Play Video</p>
+                        <img src="/images/Image-2.png" alt="Office Image" class="img-fluid">
+                        <div class="bottom_text">
+                            <p class="fs-4 fw-medium text_color">Legal</p>
+                            <p class="fs-4 fw-medium text_color">Engineering</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="text-section d-flex flex-column justify-content-start  Founder_Message">
+                        <div class="d-flex justify-content-start align-items-center gap-3">
+                            <img src="/images/vecter-1.png" alt="law" style="width: 25px; height: 25px;">
+                            <p class="mt-5" style="border-bottom:2px solid #c4c4c4"> GET TO KNOW</p>
+                        </div>
+                        <h2 class="mb-3 text_color">Founder's Message</h2>
+                        <p class="mb-1">At HERDEM Attorneys at Law, we are dedicated to guiding businesses through the
+                            complexities of international trade, defense procurement, and regulatory compliance. As a
+                            firm based in Istanbul with a global reach, our focus is on delivering strategic, innovative
+                            solutions that empower our clients to succeed in highly regulated industries.
+                        </p>
+                    </div>
+                    <div class="d-flex justify-content-center">
+                        <div class="text-section-2 d-flex flex-column justify-content-center  mt-4 w-50">
+                            <div>
+                                <p>consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna
+                                    aliqua.</p>
+                            </div>
+                            <img src="/images/signechar.png" alt="signechar"
+                                style="width: 150px; height: 50px; margin:auto;">
+
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <p class="fs-6">Learn More <i class="bi bi-arrow-return-right ms-2 pt-2 "></i></p>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column justify-content-center gap-3">
+                            <div>
+                                <span><i class="bi bi-check-circle"></i></span>
+                                <span>Praesent feugiat sem mattis.</span>
+                            </div>
+                            <div>
+                                <span><i class="bi bi-check-circle"></i></span>
+                                <span>Praesent feugiat sem mattis.</span>
+                            </div>
+                            <div>
+                                <span><i class="bi bi-check-circle"></i></span>
+                                <span>Praesent feugiat sem mattis.</span>
+                            </div>
+                            <div>
+                                <span><i class="bi bi-check-circle"></i></span>
+                                <span>Praesent feugiat sem mattis.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <!-- ************* Comprehensive Legal Insight for Every Challenge, Every Industry ******************** -->
+    <section class="container-fluid top_bg_color position-relative ">
+        <div style="height: 450px;">
+            <div class="container text-center text-white">
+                <div class="row ">
+                    <div class="col-12  ">
+                        <h2 class="pt-5 responsive-heading ">
+                            Comprehensive Legal Insight for Every Challenge, <br> Every Industry
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="" style="margin-top: -250px; ">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2  row-cols-lg-4 gy-5 gy-lg-0 ">
+                <div class="col ">
+                    <div class="service-card ">
+                        <div class="text-left ps-2 pt-4">
+                            <h5 class="text_color">Corporate and Commercial</h5>
+                            <p>Quis nostrud exercitation ullamco
+                                Aliqua ut enim ad minim veniam.</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center ps-2">
+                            <p>Service Details<i class="bi bi-arrow-return-right"></i></p>
+                        </div>
+                        <div class="half-circle-container">
+                            <div class="hover-trigger"></div>
+                            <img src="/images/hover-image.png" alt="Corporate Business" class="circle-image">
+                            <div class="image-tooltip">Corporate Solutions</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class=" col">
+                    <div class="service-card">
+
+                        <div class="text-left ps-2 pt-4">
+                            <h5 class="text_color">Corporate and Commercial</h5>
+                            <p>Quis nostrud exercitation ullamco
+                                Aliqua ut enim ad minim veniam.</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center ps-2">
+                            <p>Service Details<i class="bi bi-arrow-return-right"></i></p>
+                        </div>
+                        <div class="half-circle-container">
+                            <div class="hover-trigger"></div>
+                            <img src="/images/hover-image.png" alt="Intellectual Property" class="circle-image">
+                            <div class="image-tooltip">IP Protection</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class=" col">
+                    <div class="service-card">
+
+                        <div class="text-left ps-2 pt-4">
+                            <h5 class="text_color">Corporate and Commercial</h5>
+                            <p>Quis nostrud exercitation ullamco
+                                Aliqua ut enim ad minim veniam.</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center ps-2">
+                            <p>Service Details<i class="bi bi-arrow-return-right"></i></p>
+                        </div>
+
+                        <div class="half-circle-container">
+                            <div class="hover-trigger"></div>
+                            <img src="/images/hover-image.png" alt="Government Contracts" class="circle-image">
+                            <div class="image-tooltip">Public Sector</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class=" col">
+                    <div class="service-card">
+
+                        <div class="text-left ps-2 pt-4">
+                            <h5 class="text_color">Corporate and Commercial</h5>
+                            <p>Quis nostrud exercitation ullamco
+                                Aliqua ut enim ad minim veniam.</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center ps-2">
+                            <p>Service Details<i class="bi bi-arrow-return-right"></i></p>
+                        </div>
+
+                        <div class="half-circle-container">
+                            <div class="hover-trigger"></div>
+                            <img src="/images/hover-image.png" alt="Financial Services" class="circle-image ">
+                            <div class="image-tooltip">Financial Growth</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--*** button ***-->
+        <!-- <div class="b py-5  d-flex align-items-center justify-content-center"> -->
+        <button class=" py-3 px-4 fw-bold  btn-custom fs-6 " style="margin-left:40%; margin-top:50px;">See More Services
+            <i class="fa-solid fa-arrow-trend-up " style="color: #292929;"></i></button>
+        <!-- </div> -->
+    </section>
+    <!-- ************* End Cards ******************** -->
+
+    <!--*** We're very experience in professional Law solution  firm Company ***-->
+    <section class="mt-5">
+        <div class="container py-5">
+            <div class="row ">
+                <div class="col-lg-6 col-12">
+                    <div class="text-section d-flex flex-column justify-content-start">
+                        <div class="d-flex justify-content-start align-items-center gap-3">
+                            <img src="/images/vecter-1.png" alt="law" style="width: 25px; height: 25px;">
+                            <p class=" mt-3" style="border-bottom:2px solid #c4c4c4">Why Choose Us</p>
+                        </div>
+
+                        <h2 class="mb-2 text_color">We're very experience in </h2>
+                        <h2 class="mb-2 text_color"> professional Law solution</h2>
+                        <h2 class="mb-2 text_color">firm Company</h2>
+                        <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        </p>
+                        <div class="d-flex flex-column justify-content-between align-items-start ">
+                            <div class="d-flex align-items-center justify-content-start gap-3">
+                                <img src="/images/icons/manicon.png" alt="lawer">
+                                <div class="mt-3">
+                                    <h5 class="text_color">Affordable Fees</h5>
+                                    <p>Exercitation ullamco laboris nisi ut aliquip.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start gap-3">
+                                <img src="/images/icons/timeIcon.png" alt="lawer">
+                                <div class="mt-3">
+                                    <h5 class="text_color">Quick & Positive Result</h5>
+                                    <p>Consectetur adipiscing elit, sed do eiusmod tempor. </p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start gap-3">
+                                <img src="/images/icons/moneyicon.png" alt="lawer">
+                                <div class="mt-3">
+                                    <h5 class="text_color">Knowledgeable Attorneys</h5>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12 col-lg-6">
+                    <div class="media-box position-relative">
+                        <!-- Background Image -->
+                        <img src="/images/icons/group.png" alt="Video Placeholder" class="img-fluid w-100">
+                        <!-- Video Overlay -->
+                        <div class="video-wrapper">
+                            <video id="myVideo" src="/images/icons/uidesign.mp4" controls playsinline
+                                class="video-thumb">
+                            </video>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- *************End  professional Law solution ******************** -->
+
+
+    <!-- ********    Badges  slider        ******* -->
+    <section class="section-2 container-fluid p-2">
+        <!-- Badges -->
+        <div class=" badges swiper  p-5 overflow-hidden w-100">
+            <div class="swiper-wrapper align-items-center">
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image1.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image2.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image3.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image4.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image5.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image6.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image1.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image2.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image3.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image4.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image5.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="swiper-slide d-flex justify-content-center">
+                    <div>
+                        <img src="images/icons/image6.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ************* End Badges  slider******************** -->
+
+        <!-- ************* Client's Testimonials ******************** -->
+        <section>
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <!-- left side  Image column -->
+                    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                        <div class="image-box position-relative">
+                            <img src="images/lawimage-2.png" class="img-fluid w-100" alt="">
+
+                            <!-- Call box -->
+                            <div class="call-box d-flex bg-white align-items-center gap-3">
+                                <img src="/images/Phone.png" alt="icon">
+                                <div>
+                                    <span class="fs-6 d-block">Call for legal service</span>
+                                    <span class="text_color fs-5 fw-semibold">+90 212 306 3152</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right side  Text column -->
+                    <div class="col-12 col-lg-6">
+                        <div class="text-section d-flex flex-column justify-content-start">
+                            <div class="d-flex justify-content-start align-items-center gap-3 text_boder">
+                                <img src="images/vecter-1.png" alt="law" style="width: 25px; height: 25px;">
+                                <p class="">Testimonials</p>
+                            </div>
+                            <h4 class="py-2 text_color">Client's Testimonials</h4>
+
+                            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magna aliqua </p>
+
+                            <!-- Testimonials boxes -->
+                            <!-- Testimonials box_1 -->
+                            <div
+                                class=" mb-3 d-flex flex-column justify-content-center align-items-start border_top border_bottom ">
+                                <div class="d-flex justify-content-between align-items-center mb-4"
+                                    style="width: 100%;">
+                                    <div class="d-flex align-items-center justify-content-start gap-3">
+                                        <img src="/images/man-1.png" alt="lawer">
+                                        <div class="mt-3 ">
+                                            <h6>Md Ashikul Islam</h6>
+                                            <p>Team Leader</p>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                    </p>
+
+                                </div>
+                                <div class=" ps-5">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                                    <img src="/images/Quote.png" alt=""
+                                        style="position:relative; top:0px; left:400px; width:40px; height:40px;">
+                                </div>
+                            </div>
+                            <!-- Testimonials box_1 -->
+                            <!-- Testimonials box_2 -->
+                            <div
+                                class="d-flex flex-column justify-content-between align-items-start border_top border_bottom  ">
+                                <div class="d-flex justify-content-between align-items-center mb-4"
+                                    style="width: 100%;">
+                                    <div class="d-flex align-items-center justify-content-start gap-3">
+                                        <img src="/images/man-2.png" alt="lawer">
+                                        <div class="mt-3 ">
+                                            <h6>Md Ashikul Islam</h6>
+                                            <p>Team Leader</p>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                        <i class="fa-solid fa-star" style="color: #aeadad;"></i>
+                                    </p>
+
+                                </div>
+                                <div class=" ps-5">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+                                        nostrud
+                                        exercitation
+                                        consectetur adipiscing elit.</p>
+                                    <img src="/images/Quote.png" alt=""
+                                        style="position:relative; top:0px; left:400px;  width:40px; height:40px;">
+                                </div>
+                            </div>
+                            <!-- Testimonials box_2 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ************* Client's Testimonials ******************** -->
+
+
+
+        <!-- ************* Our Featured Cases ******************** -->
+        <section>
+            <div class="container-fluid py-5" style="background-color:#9D2728;">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <!-- ===== Left Content ===== -->
+                        <div class="col-lg-4 col-md-12 text-white mb-4 mb-lg-0">
+                            <div class="d-flex flex-column gap-4">
+
+                                <div class="d-flex gap-3 align-items-center">
+                                    <img src="/images/scale-3.png" alt="law" width="25" height="25">
+                                    <p class="mb-0">Testimonials</p>
+                                </div>
+
+                                <h2 class="fw-bold">Our Featured <br> Cases</h2>
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                                </p>
+
+                                <div class="d-flex justify-content-lg-start justify-content-center">
+                                    <button class="py-3 px-5 fw-bold fs-5 btn btn-custom_border">
+                                        Explore More
+                                        <i class="fa-solid fa-arrow-trend-up ps-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ===== Card 1 ===== -->
+                        <div class="col-lg-4 col-md-6 col-12 mb-4">
+                            <div class="border border-top-0 text-white h-100">
+                                <img src="/images/carimage.png" class="img-fluid w-100" alt="Car Accident">
+
+                                <div class="d-flex justify-content-between align-items-center p-3">
+                                    <div>
+                                        <h5 class="mb-0">Car Accident</h5>
+                                        <h6 class="mb-0">With Syndrome</h6>
+                                    </div>
+                                    <i class="bi bi-box-arrow-up-right fs-3 border-start ps-3"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ===== Card 2 ===== -->
+                        <div class="col-lg-4 col-md-6 col-12 mb-4">
+                            <div class="border border-top-0 text-white h-100">
+                                <img src="/images/man-3.png" class="img-fluid w-100" alt="Chicago Accident">
+
+                                <div class="d-flex justify-content-between align-items-center p-3">
+                                    <div>
+                                        <h5 class="mb-0">Chicago Car Accident</h5>
+                                        <h6 class="mb-0">With Syndrome</h6>
+                                    </div>
+                                    <i class="bi bi-box-arrow-up-right fs-3 border-start ps-3"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ************* Our Featured Cases ******************** -->
+
+        <!-- ****   We are personally committed to securing your justice ****** -->
+        <section class="mb-5 ">
+            <div class="container-fluid py-5">
+                <div class="container text-center">
+                    <!-- ===== Heading ===== -->
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <div class="d-inline-flex flex-column align-items-start gap-2 text-secondary">
+                                <span class="d-flex align-items-center gap-2 text-uppercase fw-medium">
+                                    <img src="/images/vecter-1.png" alt="vector image" width="25" height="25">
+                                    Our Attorneys
+                                </span>
+                                <hr class="w-100 m-0" style="border-color:#414141;">
+                            </div>
+
+                            <p class="fs-4 fs-md-3 fw-semibold mt-3 mb-0" style="color:#9D2728;">
+                                We are personally committed to
+                            </p>
+                            <p class="fs-4 fs-md-3 fw-semibold" style="color:#9D2728;">
+                                securing your justice
+                            </p>
+                        </div>
+                    </div>
+                    <!-- ===== Cards ===== -->
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                        <!-- Card 1 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="/images/lawer-1.png" class="card-img-top img-fluid" alt="lawerimage">
+                                <div class="card-body">
+                                    <h5>Stephen Larry</h5>
+                                    <p class="card-text">
+                                        There are many variations of passages of Lorem Ipsum available.
+                                    </p>
+                                    <a href="#" class="link-secondary">
+                                        View Attorney Profile
+                                        <i class="bi bi-arrow-return-right ps-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="/images/lawer-2.png" class="card-img-top img-fluid" alt="lawerimage">
+                                <div class="card-body">
+                                    <h5>Stephen Larry</h5>
+                                    <p class="card-text">
+                                        There are many variations of passages of Lorem Ipsum available.
+                                    </p>
+                                    <a href="#" class="link-secondary">
+                                        View Attorney Profile
+                                        <i class="bi bi-arrow-return-right ps-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="/images/lawer-3.png" class="card-img-top img-fluid" alt="lawerimage">
+                                <div class="card-body">
+                                    <h5>Ashikul Islam</h5>
+                                    <p class="card-text">
+                                        There are many variations of passages of Lorem Ipsum available.
+                                    </p>
+                                    <a href="#" class="link-secondary">
+                                        View Attorney Profile
+                                        <i class="bi bi-arrow-return-right ps-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="/images/lawer-4.png" class="card-img-top img-fluid" alt="lawerimage">
+                                <div class="card-body">
+                                    <h5>Stephen Larry</h5>
+                                    <p class="card-text">
+                                        There are many variations of passages of Lorem Ipsum available.
+                                    </p>
+                                    <a href="#" class="link-secondary">
+                                        View Attorney Profile
+                                        <i class="bi bi-arrow-return-right ps-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ****   We are personally committed to securing your justice ****** -->
+
+
+        <!-- ******  Ready to assist you in resolving any legal issues you may have  *** -->
+        <section>
+            <div class="container-fluid top_bg_color bg_img_2">
+                <div class="container py-5 text-center text-white">
+                    <div class="row">
+                        <div class="col-12 d-flex flex-column justify-content-center align-items-center">
+                            <h2 class="pt-3 mb-1 responsive-heading">
+                                Ready to assist you in resolving any
+                            </h2>
+                            <h2 class="pb-4 mb-3 responsive-heading">
+                                legal issues you may have
+                            </h2>
+                            <p class="px-3 responsive-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt
+                            </p>
+                            <p class="pb-3 px-3 responsive-text">
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam
+                            </p>
+                            <button class="px-4 py-3 fw-bold btn-custom-2 responsive-btn">
+                                Make an Appointment
+                                <i class="fa-solid fa-arrow-right" style="color: #5f5f5f;"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ********* Ready to assist you in resolving any legal issues you may have  ***** -->
+
+        <!-- *************  Our Latest Updates &  Announcements     ********** -->
+        <section>
+            <div class="container-fluid py-5">
+                <div class="container text-start">
+
+                    <!-- Header -->
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-12">
+                            <div class="d-inline-flex flex-column align-items-start gap-2 text-secondary">
+                                <span class="d-flex align-items-center gap-2 text-uppercase fw-medium small">
+                                    <img src="/images/vecter-1.png" alt="vector image" width="25" height="25">
+                                    News & Events
+                                </span>
+                                <hr class="w-100 m-0" style="border: 1px solid #414141;">
+                            </div>
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 gap-md-5 mt-3">
+                                <p class="fs-4 fw-semibold text-color mb-0">Our Latest Updates & Announcements</p>
+                                <button class="px-4 py-3 fw-bold btn-custom-3 fs-6 text_color">View All Blog Post
+                                    <i class="fa-solid fa-arrow-trend-up text_color"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cards Row -->
+                    <div class="row my-4  py-4">
+                        <!-- Card 1 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="d-flex flex-column flex-md-row gap-3">
+                                <div class="text-end text-muted fs-5 fw-semibold flex-shrink-0">
+                                    <div>16</div>
+                                    <div>Sep</div>
+                                    <div>2024</div>
+                                </div>
+                                <div class="border-start border-3 ps-3">
+                                    <h6 class="mb-2">Herdem Is Organizing A Webinar On "Beyond The Basics: Advanced
+                                        Licensing Insights For Listed Individuals - UK Sanctions"</h6>
+                                    <a href="#"
+                                        class="text-decoration-none d-inline-flex align-items-center fs-6 text-muted">Read
+                                        More <i class="bi bi-arrow-return-right ps-3 mt-2"></i></a>
+                                    <div class="mt-2 text-muted small">
+                                        <span><i class="bi bi-tag"></i> NEWS</span>
+                                        <span class="mx-2">|</span>
+                                        <span><i class="bi bi-calendar3"></i>16 September, 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="d-flex flex-column flex-md-row gap-3">
+                                <div class="text-end text-muted fs-5 fw-semibold flex-shrink-0">
+                                    <div>16</div>
+                                    <div>Sep</div>
+                                    <div>2024</div>
+                                </div>
+                                <div class="border-start border-3 ps-3">
+                                    <h6 class="mb-2">Herdem Is Organizing A Webinar On "Beyond The Basics: Advanced
+                                        Licensing Insights For Listed Individuals - UK Sanctions"</h6>
+                                    <a href="#"
+                                        class="text-decoration-none d-inline-flex align-items-center fs-6 text-muted">Read
+                                        More <i class="bi bi-arrow-return-right ps-3 mt-2"></i></a>
+                                    <div class="mt-2 text-muted small">
+                                        <span><i class="bi bi-tag"></i> NEWS</span>
+                                        <span class="mx-2">|</span>
+                                        <span><i class="bi bi-calendar3"></i>16 September, 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="d-flex flex-column flex-md-row gap-3">
+                                <div class="text-end text-muted fs-5 fw-semibold flex-shrink-0">
+                                    <div>16</div>
+                                    <div>Sep</div>
+                                    <div>2024</div>
+                                </div>
+                                <div class="border-start border-3 ps-3">
+                                    <h6 class="mb-2">Herdem Is Organizing A Webinar On "Beyond The Basics: Advanced
+                                        Licensing Insights For Listed Individuals - UK Sanctions"</h6>
+                                    <a href="#"
+                                        class="text-decoration-none d-inline-flex align-items-center fs-6 text-muted">Read
+                                        More <i class="bi bi-arrow-return-right ps-3 mt-2"></i></a>
+                                    <div class="mt-2 text-muted small">
+                                        <span><i class="bi bi-tag"></i> NEWS</span>
+                                        <span class="mx-2">|</span>
+                                        <span><i class="bi bi-calendar3"></i>16 September, 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- *************  Our Latest Updates &  Announcements     ********** -->
+
+
+        <!-- ************* Form And Google map ******************** -->
+        <section>
+            <div class="container-fluid p-0">
+                <div class="map-container position-relative">
+                    <!-- Google Map -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.279184754552!2d-79.8946869851592!3d6.920894994980648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25944e693c92b%3A0x545a81693226e1c8!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+
+                    <!-- Form Overlay -->
+                    <div class="form-overlay p-4 bg-white shadow rounded">
+                        <div class="mb-3">
+                            <span class="d-flex align-items-center gap-2 text-uppercase fw-medium small">
+                                <img src="/images/vecter-1.png" alt="vector" width="25" height="25">
+                                CONTACT
+                            </span>
+                            <hr class="mt-1 mb-2" style="border-color:#414141;">
+                        </div>
+                        <h5 class="mb-3">Have a Deal? Get In Touch!</h5>
+                        <form>
+                            <div class="row mb-2">
+                                <div class="col-md-6 mb-2 mb-md-0">
+                                    <input type="text" class="form-control" placeholder="Your Name">
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email">
+                                </div>
+                            </div>
+                            <div class="mb-2"><input type="text" class="form-control" placeholder="Subject"></div>
+                            <div class="mb-2"><textarea class="form-control" rows="3"
+                                    placeholder="Your Message"></textarea>
+                            </div>
+                            <button class="btn btn-map-color w-50">Send Your Message →</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- *************End  Form And Google map ******************** -->
+
+        <!-- *************  Footer  ******************** -->
+        <footer class="top_bg_color footer_padding pt-5 w-100">
+
+            <div class="container  px-0 ">
+                <div class="position-relative ">
+                    <img src="/images/footerimage.png" style="position: absolute; right:20px; bottom:10px">
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <ul class="list-unstyled d-flex flex-column justify-content-around ">
+                            <li class="mb-3">
+                                <img src="/images/icons/herdemfooter.png" style="width: 200px; height: auto; " alt="">
+                            </li>
+                            <li class="text-white text-start mb-3">
+                                <span><i class="bi bi-geo-alt"></i></span>
+                                Kustepe Mahallesi, Mecidiyekoy Yolu Caddesi, Trump Towers, Ofis Kule:2 Kat:18, No:12,
+                                Sisli
+                                Mecidiyekoy, Istanbul, Turkey
+                            </li>
+                            <li class="mb-1 ">
+                                <h6 class="text-white text-start fs-4">Newsletter</h6>
+                            </li>
+
+                            <li>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Username" aria-label="Username"
+                                        aria-describedby="visible-addon">
+                                    <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                        aria-label="Hidden input" aria-describedby="visible-addon">
+                                    <span class="input-group-text" id="visible-addon">@</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col " style="margin-left: 200px;">
+                        <h6 class="text-white text-start mb-2 ">The Firm</h6>
+                        <hr style="height:3px; background-color: #ffffff; width: 100px;">
+                        <ul class=" list-unstyled d-flex flex-column justify-content-around ">
+                            <li class="text-white text-start"> Get to Know</li>
+                            <li class="text-white text-start"> Community</li>
+                            <li class="text-white text-start"> Compliance</li>
+                            <li class="text-white text-start">Conduct & Ethics</li>
+                            <li class="text-white text-start"> Social Responsibility</li>
+                            <li class="text-white text-start"> Human Resources</li>
+                            <li class="text-white text-start"> Our Values</li>
+                            <li class="text-white text-start"> Our Conyact</li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h6 class="text-white text-start mb-2 ">Capabilities</h6>
+                        <hr style="height:3px; background-color: #ffffff; width: 100px;">
+                        <ul class="list-unstyled d-flex flex-column justify-content-around ">
+                            <li class="text-white text-start">Practice Areas</li>
+                            <li class="text-white text-start">FAQ</li>
+                            <li class="text-white text-start">Terms of Service</li>
+                            <li class="text-white text-start">Key Industries</li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <div class="d-flex gap-2 mb-3 ">
+
+                            <span class="social-media d-flex align-items-center justify-content-center"
+                                style="background-color: #f9fbf9; border-radius:50%; width:30px; height:30px;"><a
+                                    href="#"><i class="fa-brands fa-instagram text-dark fs-5 mt-1 "></i></a></span>
+                            <span class="social-media d-flex align-items-center justify-content-center"
+                                style="background-color: #fefffe; border-radius:50%; width:30px; height:30px;"><a
+                                    href="#"><i class="fa-brands fa-facebook-f text-dark fs-5 mt-1 "></i></a></span>
+                            <span class="social-media d-flex align-items-center justify-content-center"
+                                style="background-color: #e6eae5; border-radius:50%; width:30px; height:30px;"><a
+                                    href="#"><i class="fa-brands fa-linkedin-in text-dark fs-5 mt-1 "></i></a></span>
+                            <span class="social-media d-flex align-items-center justify-content-center"
+                                style="background-color: #f6f6f6; border-radius:50%; width:30px; height:30px;"><a
+                                    href="#"><i class="fa-brands fa-twitter text-dark fs-5 mt-1 "></i></a></span>
+                        </div>
+                        <ul class="me-3 list-unstyled d-flex flex-column justify-content-around ">
+                            <h4 class="text-white text-start mb-2 "><a href="#" class="text-white">Explore</a></h4>
+                            <h4 class="text-white text-start mb-2 "><a href="#" class="text-white">News & Events</a>
+                            </h4>
+                            <h4 class="text-white text-start mb-2 "><a href="#" class="text-white">Contact Us</a></h4>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- --------------------------------------------- -->
+            <hr style="height:3px; background-color: #ffffff; ">
+            <div class="copyright-text text-white">
+                Created by Naheed Deedar | © 2025 Herdemlaw. All rights reserved By DigiTech infra.
+            </div>
+            <hr class="footer-line">
+
+            <!-- --------------------------------- -->
+        </footer>
+        <!-- *************  ******************** -->
+
+        
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="/js/bootstrap.min.js"></script>
+        <script src="/slider.js"></script>
+        <script src="/cardhover.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="js/badgesslider.js"></script>
+        <script src="badges_2.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+</body>
+
+</html>

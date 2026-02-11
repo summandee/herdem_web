@@ -1,0 +1,36 @@
+    /* Base styles */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background-color: #333;
+      color: white;
+    }
+
+    /* Desktop logo (hidden on mobile) */
+    .logo-desktop {
+      display: none;
+    }
+
+    /* Mobile logo (shown by default) */
+    .logo-mobile {
+      display: block;
+    }
+
+    /* Desktop styles (min-width: 768px) */
+    @media (min-width: 768px) {
+      .logo-desktop {
+        display: block;
+      }
+      .logo-mobile {
+        display: none;
+      }
+    }
+
+    /* Optional: Make logo images responsive */
+    .logo-desktop img,
+    .logo-mobile img {
+      height: 40px;
+      width: auto;
+    }

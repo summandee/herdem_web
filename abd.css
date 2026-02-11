@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar {
+  background-color: white;
+  padding: 0.8rem 2rem;
+}
+.navbar-brand img {
+  height: 40px;
+}
+.main-logo img {
+  display: block;
+  margin: 0 auto;
+  margin-top: 28px;
+}
+@media (min-width: 992px) {
+  .navbar {
+    justify-content: center;
+  }
+  .navbar-collapse {
+    flex-basis: 100%;
+    justify-content: space-between;
+    max-width: 1200px;
+  }
+  .navbar-left,
+  .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .main-logo {
+    position: relative;
+    top: -110px;
+    z-index: 10;
+    margin-bottom: -260px;
+  }
+  .top-navbar {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 991px) {
+  .navbar-brand {
+    margin: 0;
+  }
+  .main-logo {
+    display: none;
+  }
+}
+
+

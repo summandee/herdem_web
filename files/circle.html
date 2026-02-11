@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Services - Interactive Cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #546e7a;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            height: 400px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-content {
+            padding: 35px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .service-number {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            color: #e74c3c;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e74c3c;
+            font-weight: 600;
+        }
+        
+        .card-description {
+            color: #546e7a;
+            line-height: 1.8;
+            font-size: 1rem;
+            flex-grow: 1;
+        }
+        
+        .card-features {
+            margin-top: 20px;
+            list-style: none;
+        }
+        
+        .card-features li {
+            color: #78909c;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .card-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        /* Half-circle hover area aligned to the left */
+        .hover-trigger {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 120px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 0 120px 120px 0;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 3;
+            box-shadow: 5px 0 15px rgba(231, 76, 60, 0.3);
+        }
+        
+        .hover-trigger::before {
+            content: '👁️';
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+            transform: rotate(90deg);
+        }
+        
+        .hover-trigger:hover {
+            width: 70px;
+            height: 140px;
+            box-shadow: 8px 0 20px rgba(231, 76, 60, 0.4);
+        }
+        
+        .hover-trigger:hover::before {
+            transform: rotate(90deg) scale(1.2);
+        }
+        
+        /* Image reveal area */
+        .image-reveal {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: white;
+            overflow: hidden;
+            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .hover-trigger:hover ~ .image-reveal {
+            width: 100%;
+        }
+        
+        .image-reveal img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.3), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease 0.2s;
+        }
+        
+        .hover-trigger:hover ~ .image-reveal .image-overlay {
+            opacity: 1;
+        }
+        
+        .overlay-text {
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .service-card {
+                height: 380px;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            color: #546e7a;
+            font-size: 0.9rem;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Professional Business Services</h1>
+            <p class="subtitle">Hover over the red half-circle to explore our services</p>
+        </header>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-number">1</div>
+                <div class="card-content">
+                    <h2 class="card-title">Corporate And Commercial</h2>
+                    <p class="card-description">
+                        Comprehensive legal and strategic solutions for businesses of all sizes. From formation to expansion, we support your corporate journey.
+                    </p>
+                    <ul class="card-features">
+                        <li>Business Formation</li>
+                        <li>Mergers & Acquisitions</li>
+                        <li>Corporate Governance</li>
+                    </ul>
+                </div>
+                <div class="hover-trigger"></div>
+                <div class="image-reveal">
+                    <img src="https://picsum.photos/seed/corporate-business/600/300.jpg" alt="Corporate Business">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Strategic Business Solutions</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">2</div>
+                <div class="card-content">
+                    <h2 class="card-title">Intellectual Property</h2>
+                    <p class="card-description">
+                        Protect your valuable innovations and creative works. Our IP specialists help secure patents, trademarks, and copyrights.
+                    </p>
+                    <ul class="card-features">
+                        <li>Patent Registration</li>
+                        <li>Trademark Protection</li>
+                        <li>IP Portfolio Management</li>
+                    </ul>
+                </div>
+                <div class="hover-trigger"></div>
+                <div class="image-reveal">
+                    <img src="https://picsum.photos/seed/intellectual-property/600/300.jpg" alt="Intellectual Property">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Innovation Protection</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">3</div>
+                <div class="card-content">
+                    <h2 class="card-title">Government Contracts</h2>
+                    <p class="card-description">
+                        Navigate the complex world of government procurement with confidence. We assist with bid preparation and compliance.
+                    </p>
+                    <ul class="card-features">
+                        <li>Bid Preparation</li>
+                        <li>Regulatory Compliance</li>
+                        <li>Contract Management</li>
+                    </ul>
+                </div>
+                <div class="hover-trigger"></div>
+                <div class="image-reveal">
+                    <img src="https://picsum.photos/seed/government-contracts/600/300.jpg" alt="Government Contracts">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Public Sector Excellence</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">4</div>
+                <div class="card-content">
+                    <h2 class="card-title">Financial Services</h2>
+                    <p class="card-description">
+                        Strategic financial advice to optimize your business performance. From tax planning to investment strategies.
+                    </p>
+                    <ul class="card-features">
+                        <li>Tax Planning</li>
+                        <li>Investment Advisory</li>
+                        <li>Risk Management</li>
+                    </ul>
+                </div>
+                <div class="hover-trigger"></div>
+                <div class="image-reveal">
+                    <img src="https://picsum.photos/seed/financial-services/600/300.jpg" alt="Financial Services">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Financial Growth Strategies</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 Professional Business Services. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Add smooth entrance animation
+        const cards = document.querySelectorAll('.service-card');
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+        
+        cards.forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+        
+        // Add click interaction for mobile devices
+        const hoverTriggers = document.querySelectorAll('.hover-trigger');
+        
+        hoverTriggers.forEach(trigger => {
+            trigger.addEventListener('click', function(e) {
+                e.preventDefault();
+                const imageReveal = this.nextElementSibling;
+                
+                if (imageReveal.style.width === '100%') {
+                    imageReveal.style.width = '0';
+                } else {
+                    // Close all other reveals
+                    document.querySelectorAll('.image-reveal').forEach(reveal => {
+                        reveal.style.width = '0';
+                    });
+                    imageReveal.style.width = '100%';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

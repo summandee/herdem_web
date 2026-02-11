@@ -1,0 +1,541 @@
+/* In your CSS */
+@import "~bootstrap-icons/font/bootstrap-icons.css";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.top_bg_color {
+  background-color: #9D2728;
+}
+
+body {
+  background-color: #fff;
+}
+
+/* https://clamp.font-size.app/ */
+h1 {
+  font-size: clamp(1.875rem, 1.4583rem + 1.8519vw, 3.125rem);
+}
+
+.b {
+  border: 5px solid #b9e608;
+}
+
+
+.overlay {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(157, 39, 40, 0.4));
+}
+
+.hero_section {
+  position: relative;
+  /* Ensure this is the container of your image */
+}
+
+
+/* custom button */
+.btn-custom {
+  border: 3px solid #747474;
+  outline: none;
+  box-shadow: none !important;
+  color: #252525;
+}
+
+.btn-custom_border {
+  border: 2px solid #eae9e9;
+  outline: none;
+  box-shadow: none !important;
+  color: #fefefe;
+  background: transparent;
+}
+.btn-custom_border:hover{
+  background: #ffff;
+  color: #252525;
+
+}
+.btn-custom:focus {
+  outline: none;
+}
+
+.btn-color {
+  border: 2px solid #d1d0d0;
+  background: transparent;
+  color: #ffffff;
+}
+
+.btn-custom-2 {
+  border: none;
+  background: #fcfcfc;
+  outline: none;
+  /* box-shadow: 0 0 2px 3px #f1f0f0 !important; */
+  color: #5f5f5f;
+}
+
+.btn-custom-2 {
+  width: auto;
+  min-width: 200px;
+  white-space: nowrap;
+}
+
+@media (max-width: 576px) {
+  .btn-custom-2 {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+.btn-custom-3 {
+  border: none;
+  background: #fcfcfc;
+  outline: none;
+  box-shadow: 0 0 2px 3px #f88e8e !important;
+}
+
+.btn-custom-2:focus {
+  outline: none;
+}
+.btn-map-color{
+  background-color: #575757;
+  color: #e4e4e4;
+}
+
+.bg_img_2 {
+  background-image: url('/images/bg_img_2.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.bg_card {
+  background-image: url('/images/vector-3.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.bg_scale {
+  background-image: url('/images/vector-3.png');
+  /* background-position: left bottom; */
+  background-position: 0% 100%;
+  background-repeat: no-repeat;
+}
+
+.bg_map {
+  background-image: url('/images/map.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.bg_card_1 {
+  background-image: url('/images/cards/Features1.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+
+.bg_card_3 {
+  background-image: url('/images/cards/Features3.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+ .bg_card_2 .border:hover {
+        border: 2px solid white !important; /* Optional: thicker border on hover */
+        transition: border 0.3s ease;
+        padding: 2px; /* Adjust padding if needed to avoid content shift */
+    }
+
+ .bg_card_3 .border:hover {
+        border: 2px solid white !important; /* Optional: thicker border on hover */
+        transition: border 0.3s ease;
+        padding: 2px; /* Adjust padding if needed to avoid content shift */
+    }
+
+/* ****** Badge container ***** */
+
+.content {
+  margin-top: -200px;
+}
+
+.bottom_text {
+  margin-top: -100px;
+  margin-left: 20px;
+}
+
+.vertical-text {
+  transform: rotate(269deg);
+  transform-origin: top right;
+  position: relative;
+  right: 33%;
+  bottom: -75px;
+  color: #b32e2e;
+  white-space: nowrap;
+}
+
+.text_color {
+  color: #b32e2e;
+}
+
+.bg-scale {
+  /* width: 100%; */
+  height: 100%;
+  background-image: url('/images/law-scale.png');
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: contain;
+
+}
+
+.text_boder {
+  display: inline-block;
+  border-bottom: 2px solid #8b8a8a;
+  width: fit-content;
+
+}
+
+.text_boder_2 {
+  display: inline-block;
+  border-bottom: 2px solid #dfdede;
+  width: fit-content;
+
+}
+
+.border_top {
+  border-top: 2px solid #acabab;
+  border-top-right-radius: 25%;
+  padding: 20px 40px;
+
+}
+
+.border_bottom {
+  border-bottom: 2px solid #acabab;
+  border-bottom-left-radius: 25%;
+}
+
+
+/* ********   google map container ********  */
+
+.map-container {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.form-overlay {
+  position: absolute;
+  top: 70px;
+  height: 400px;
+  left: 60px;
+  width: 450px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(36, 36, 36, 0.1);
+  z-index: 10;
+}
+
+.form-overlay h5 {
+  color: #b22222;
+}
+
+
+/* ********************************* */
+/* Target the footer container */
+.footer-container {
+  /* Ensure no padding pushes content up from the bottom */
+  padding-bottom: 0;
+  /* Optional: If you want the footer to have a fixed height or be sticky */
+  position: relative;
+}
+
+/* Target the copyright text wrapper */
+.copyright-text {
+  /* Remove any default bottom margin */
+  margin-bottom: 10px;
+  /* Ensure it's positioned at the very bottom */
+  position: static;
+  /* or relative if needed for other reasons */
+}
+
+/* Target the horizontal rule */
+hr.footer-line {
+  /* Remove default margins */
+  margin-bottom: 0;
+  /* Position it directly below the copyright text */
+  border: none;
+  border-top: 2px solid #ffffff;
+  /* Adjust color to match your design */
+  /* Ensure it spans the full width */
+  width: 100%;
+  /* Optional: Add a tiny top margin if needed for visual spacing */
+  margin-top: 5px;
+}
+
+.footer_padding {
+  padding-left: 0px;
+  padding-bottom: 0px;
+  padding-right: 0px;
+}
+
+/* *************************** Badges slider ****************** */
+.carousel_div {
+  margin: 100px auto;
+  width: 90%;
+  /* border: 4px solid #000; */
+  overflow: hidden;
+  position: relative;
+  gap: 1em;
+}
+
+.group {
+  display: flex;
+  /* No gap here — use margin on cards instead */
+  animation: spin 12s linear infinite;
+  /* Prevent user selection during scroll */
+  user-select: none;
+  gap: 2em;
+}
+
+.group:hover {
+  animation-play-state: paused;
+}
+
+.card_badges {
+  flex: 0 0 auto;
+  height: 100px;
+  display: flex;
+  padding: 20px 10px;
+  justify-content: center;
+  align-items: center;
+  margin-right: 16px;
+  /* Instead of gap */
+}
+
+/* Last card ko margin-right na dein, lekin infinite loop mein yeh matter nahi karta */
+/* To avoid complexity, hum duplicate set mein bhi margin rakhte hain */
+
+.card_badges img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@keyframes spin {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.cards-container * {
+  border: 2px solid #252525;
+}
+
+/* ***************** Testing****************** */
+
+/* Text & spacing responsive  */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    /* width: 100% !important; */
+  }
+}
+
+@medi (max-width: 576px) {
+  .hero-content h1 {
+    font-size: 1.25rem;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+}
+.text-color{
+  color: #950507;
+}
+
+/* **************Compet_pricing*************** */
+/* Compet_pricing */
+@media (max-width: 768px) {
+  .Compet_pricing {
+    margin-top: 100px;
+  }
+}
+
+@medi (max-width: 576px) {
+  .Compet_pricing {
+    margin-top: 60px;
+  }
+}
+
+/* <!-- ****** video_position****** --> */
+
+/* video_position */
+.video_position {
+  position: absolute;
+  top: 100px;
+  left: 4400px;
+  width: 524px;
+  height: 330px;
+  object-fit: cover;
+}
+
+/* **********video test********** */
+/* Parent container */
+.media-box {
+  position: relative;
+}
+
+/* Desktop & Tablet → video image ke upar */
+.video-wrapper {
+  position: absolute;
+  bottom: -10%;
+  left: 25%;
+  transform: translateX(-50%);
+  width: 75%;
+}
+
+
+
+/* Tablet + Mobile (image ke neeche) */
+@media (max-width: 991px) {
+  .video-wrapper {
+    position: static;
+    /* overlay remove */
+    transform: none;
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+/* Video style */
+.video-thumb {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+/* ***********badges slider*********** */
+
+ /* <!-- ************* Client's Testimonials ******************** --> */
+/* Image + call box */
+.image-box {
+  position: relative;
+}
+
+.call-box {
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 60%;
+  height: 75px;
+  padding-left: 12px;
+}
+
+/* Quote icon fix */
+.quote-icon {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 40px;
+}
+
+/* TESTIMONIAL spacing */
+.text-section p {
+  font-size: 15px;
+}
+
+/* =====================
+   TABLET & MOBILE
+===================== */
+@media (max-width: 991px) {
+  .call-box {
+    position: static;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .ps-5 {
+    padding-left: 0 !important;
+  }
+
+  .quote-icon {
+    position: static;
+    margin-top: 10px;
+  }
+}
+
+/* <!-- ************* Our Featured Cases ******************** --> */
+/* Button center on mobile */
+@media (max-width: 991px) {
+  .btn-custom_border {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Card spacing & consistency */
+@media (max-width: 767px) {
+  .border {
+    text-align: center;
+  }
+
+  .border img {
+    height: auto;
+  }
+
+  .bi-box-arrow-up-right {
+    padding-left: 10px;
+  }
+}
+
+/* <!-- ****   We are personally committed to securing your justice ****** --> */
+/* Mobile & Tablet center alignment */
+@media (max-width: 991px) {
+
+  /* Center cards */
+  .row-cols-1 > .col,
+  .row-cols-md-2 > .col {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Card width control */
+  .card {
+    width: 100%;
+    max-width: 420px; /* clean centered look */
+    text-align: center;
+  }
+
+  /* Card body content */
+  .card-body {
+    text-align: center;
+  }
+
+  /* Center link */
+  .card-body a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Heading text center */
+  .container.text-center p {
+    text-align: center;
+  }
+}
+/* *********************** Overlapping Cards ************/
+

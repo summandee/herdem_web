@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Language Selector</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .language-btn {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 6px 12px;
+            min-width: 100px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        
+        .language-btn:hover {
+            border-color: #aaa;
+            background-color: #f8f9fa;
+        }
+        
+        .flag-icon {
+            width: 20px;
+            height: 15px;
+        }
+        
+        .dropdown-menu {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 8px 0;
+            min-width: 120px;
+            margin-top: 4px;
+        }
+        
+        .language-item {
+            display: flex;
+            align-items: center;
+            padding: 6px 12px;
+            gap: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .language-item:hover {
+            background-color: #f8f9fa;
+        }
+        
+        .dropdown-toggle::after {
+            display: none;
+        }
+        
+        .chevron {
+            width: 12px;
+            height: 12px;
+            fill: currentColor;
+            margin-left: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <!-- Language Selector -->
+        <div class="dropdown">
+            <!-- Current language button -->
+            <button id="langBtn" class="language-btn dropdown-toggle d-flex align-items-center" 
+                    type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="https://flagcdn.com/w20/us.png" alt="US Flag" class="flag-icon">
+                <span>EN-US</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+                </svg>
+            </button>
+            
+            <!-- Dropdown Menu - Shows ONLY the OTHER language -->
+            <ul class="dropdown-menu" aria-labelledby="langBtn">
+                <li>
+                    <a class="dropdown-item language-item" href="#" onclick="switchLanguage('TR-TR', 'https://flagcdn.com/w20/tr.png')">
+                        <img src="https://flagcdn.com/w20/tr.png" alt="Turkey Flag" class="flag-icon">
+                        TR-TR
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        function switchLanguage(languageCode, flagUrl) {
+            // Update the current language display
+            const btn = document.getElementById('langBtn');
+            btn.innerHTML = `
+                <img src="${flagUrl}" alt="${languageCode} Flag" class="flag-icon">
+                <span>${languageCode}</span>
+                <svg class="chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+                </svg>
+            `;
+            
+            // Close dropdown
+            const dropdown = bootstrap.Dropdown.getInstance(btn);
+            if (dropdown) dropdown.hide();
+            
+            // Update dropdown menu to show the OTHER language
+            const dropdownMenu = btn.nextElementSibling; // <ul class="dropdown-menu">
+            const currentItem = dropdownMenu.querySelector('.dropdown-item');
+            
+            if (languageCode === 'TR-TR') {
+                // If we just switched to TR-TR, show EN-US in dropdown next time
+                currentItem.innerHTML = `
+                    <img src="https://flagcdn.com/w20/us.png" alt="US Flag" class="flag-icon">
+                    EN-US
+                `;
+                currentItem.onclick = function() { switchLanguage('EN-US', 'https://flagcdn.com/w20/us.png'); };
+            } else {
+                // If we just switched to EN-US, show TR-TR in dropdown next time
+                currentItem.innerHTML = `
+                    <img src="https://flagcdn.com/w20/tr.png" alt="Turkey Flag" class="flag-icon">
+                    TR-TR
+                `;
+                currentItem.onclick = function() { switchLanguage('TR-TR', 'https://flagcdn.com/w20/tr.png'); };
+            }
+            
+            console.log(`Language switched to: ${languageCode}`);
+        }
+    </script>
+</body>
+</html>

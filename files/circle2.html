@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Services - Interactive Cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #546e7a;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            height: 500px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Text content area */
+        .card-content {
+            padding: 35px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            z-index: 4;
+        }
+        
+        .service-number {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            color: #e74c3c;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e74c3c;
+            font-weight: 600;
+        }
+        
+        .card-description {
+            color: #546e7a;
+            line-height: 1.8;
+            font-size: 1rem;
+            flex-grow: 1;
+        }
+        
+        /* CIRCLE container - not rectangle! */
+        .half-circle-container {
+            position: absolute;
+            bottom: -150px; /* Half of circle outside card */
+            left: 50%;
+            transform: translateX(-50%);
+            width: 400px;
+            height: 400px;
+            border-radius: 50%; /* This makes it a perfect circle */
+            overflow: hidden;
+            z-index: 3;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(231, 76, 60, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .half-circle-container:hover {
+            transform: translateX(-50%) scale(1.05);
+            box-shadow: 0 8px 30px rgba(231, 76, 60, 0.5);
+        }
+        
+        /* Default state - red background */
+        .hover-trigger {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            transition: all 0.4s ease;
+            z-index: 2;
+        }
+        
+        /* Image inside the circle */
+        .circle-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .half-circle-container:hover .circle-image {
+            opacity: 1;
+        }
+        
+        .half-circle-container:hover .hover-trigger {
+            opacity: 0;
+        }
+        
+        /* Tooltip for the image */
+        .image-tooltip {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        
+        .image-tooltip::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid rgba(0, 0, 0, 0.9);
+        }
+        
+        .half-circle-container:hover .image-tooltip {
+            opacity: 1;
+            transform: translateX(-50%) translateY(-10px);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .service-card {
+                height: 470px;
+            }
+            
+            .card-content {
+                height: 270px;
+            }
+            
+            .half-circle-container {
+                width: 350px;
+                height: 350px;
+                bottom: -125px;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            color: #546e7a;
+            font-size: 0.9rem;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Professional Business Services</h1>
+            <p class="subtitle">Hover over the red circle to see images</p>
+        </header>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-number">1</div>
+                <div class="card-content">
+                    <h2 class="card-title">Corporate And Commercial</h2>
+                    <p class="card-description">
+                        Comprehensive legal and strategic solutions for businesses of all sizes. From formation to expansion, we support your corporate journey with expert guidance and tailored strategies to ensure sustainable growth.
+                    </p>
+                </div>
+                <div class="half-circle-container">
+                    <div class="hover-trigger"></div>
+                    <img src="https://picsum.photos/seed/corporate-business/800/800.jpg" alt="Corporate Business" class="circle-image">
+                    <div class="image-tooltip">Corporate Solutions</div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">2</div>
+                <div class="card-content">
+                    <h2 class="card-title">Intellectual Property</h2>
+                    <p class="card-description">
+                        Protect your valuable innovations and creative works. Our IP specialists help secure patents, trademarks, and copyrights to safeguard your competitive advantage in marketplace.
+                    </p>
+                </div>
+                <div class="half-circle-container">
+                    <div class="hover-trigger"></div>
+                    <img src="https://picsum.photos/seed/intellectual-property/800/800.jpg" alt="Intellectual Property" class="circle-image">
+                    <div class="image-tooltip">IP Protection</div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">3</div>
+                <div class="card-content">
+                    <h2 class="card-title">Government Contracts</h2>
+                    <p class="card-description">
+                        Navigate complex world of government procurement with confidence. We assist with bid preparation, compliance, and contract management for public sector projects.
+                    </p>
+                </div>
+                <div class="half-circle-container">
+                    <div class="hover-trigger"></div>
+                    <img src="https://picsum.photos/seed/government-contracts/800/800.jpg" alt="Government Contracts" class="circle-image">
+                    <div class="image-tooltip">Public Sector</div>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-number">4</div>
+                <div class="card-content">
+                    <h2 class="card-title">Financial Services</h2>
+                    <p class="card-description">
+                        Strategic financial advice to optimize your business performance. From tax planning to investment strategies, we help you achieve financial excellence and sustainable growth.
+                    </p>
+                </div>
+                <div class="half-circle-container">
+                    <div class="hover-trigger"></div>
+                    <img src="https://picsum.photos/seed/financial-services/800/800.jpg" alt="Financial Services" class="circle-image">
+                    <div class="image-tooltip">Financial Growth</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 Professional Business Services. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Add smooth entrance animation
+        const cards = document.querySelectorAll('.service-card');
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+        
+        cards.forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+        
+        // Add click interaction for mobile devices
+        const halfCircleContainers = document.querySelectorAll('.half-circle-container');
+        
+        halfCircleContainers.forEach(container => {
+            container.addEventListener('click', function(e) {
+                e.preventDefault();
+                const image = this.querySelector('.circle-image');
+                const trigger = this.querySelector('.hover-trigger');
+                
+                if (image.style.opacity === '1') {
+                    image.style.opacity = '0';
+                    trigger.style.opacity = '1';
+                } else {
+                    // Close all other images
+                    document.querySelectorAll('.circle-image').forEach(img => {
+                        img.style.opacity = '0';
+                    });
+                    document.querySelectorAll('.hover-trigger').forEach(trig => {
+                        trig.style.opacity = '1';
+                    });
+                    
+                    image.style.opacity = '1';
+                    trigger.style.opacity = '0';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
